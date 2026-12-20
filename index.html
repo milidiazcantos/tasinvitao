@@ -365,10 +365,10 @@ $("#icopaint").addEventListener("click", ()=>paint("abierto"));
 
 /* ventanitas de información */
 const D = {
-  fecha:  ["fecha.txt",  '<p class="big">viernes</p><p class="big">18 de diciembre</p>'],
-  hora:   ["hora.txt",   '<p class="big">22 hs</p>'],
-  lugar:  ["lugar.txt",  '<p class="big">La Enfermera</p><p class="small">Enfermera Clermont 621</p>'],
-  resumen: ["resumen.txt", '<ul class="resu"><li><b>cuándo</b>viernes 18 de diciembre, 22 hs</li><li><b>dónde</b>La Enfermera, Enfermera Clermont 621</li><li><b>traer</b>escabio, ganas de pasarla bien</li><li><b>importante</b>confirmame si comés acá o caés cenado, así calculo la comida</li></ul><button class="btn3d" id="rcopy" type="button">Copiar resumen</button><p class="kmsg" id="rmsg" role="status"></p>'],
+  fecha:  ["fecha.txt",  '<p class="big">día</p><p class="big">00 de mes</p>'],
+  hora:   ["hora.txt",   '<p class="big">00 hs</p>'],
+  lugar:  ["lugar.txt",  '<p class="big">nombre del lugar</p><p class="small">dirección</p>'],
+  resumen: ["resumen.txt", '<ul class="resu"><li><b>cuándo</b>día 00 de mes, 00 hs</li><li><b>dónde</b>nombre del lugar, dirección</li><li><b>traer</b>escabio, ganas de pasarla bien</li><li><b>importante</b>confirmame si comés acá o caés cenado, así calculo la comida</li></ul><button class="btn3d" id="rcopy" type="button">Copiar resumen</button><p class="kmsg" id="rmsg" role="status"></p>'],
   traer:  ["traer.txt", '<p>traer:</p><ul><li>tus brebajes de preferencia</li><li>vasos</li><li>banquitos</li><li>ganas de cantarte unos temaikenes</li></ul>'],
   wish:   ["wishlist.txt", '<p>recibo presentes, acá unas ideas (sin presión boludas):</p><ul>' +
     '<li>Contame una anécdota nuestra que recuerdes con cariño</li>' +
@@ -403,7 +403,7 @@ function enviarForm(n,s){
     setTimeout(()=>fin(false,'sin respuesta en 15s'),15000);
   });
 }
-const RESUMEN_TXT="Cumple de Mili\nViernes 18 de diciembre, 22 hs\nLa Enfermera, Enfermera Clermont 621\nTraer: escabio, ganas de pasarla bien\nConfirmame si comés acá o caés cenado, así calculo la comida\nInvitación: https://milidiazcantos.github.io/tasinvitao/";
+const RESUMEN_TXT="Cumple de Mili\nDía 00 de mes, 00 hs\nnombre del lugar, dirección\nTraer: escabio, ganas de pasarla bien\nConfirmame si comés acá o caés cenado, así calculo la comida\nInvitación: https://milidiazcantos.github.io/tasinvitao/";
 function initResumen(){
   const b=$("#rcopy"), m=$("#rmsg");
   b.addEventListener("click", async ()=>{
